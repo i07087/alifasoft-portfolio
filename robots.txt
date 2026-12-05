@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://i07087.github.com/alifasoft-portfolio/sitemap.xml
